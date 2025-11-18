@@ -1,4 +1,4 @@
-#!/home/akmal/Desktop/cinemazoom/venv/bin/python3
+#!/home/akmal/Desktop/kinoroom/venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
