@@ -483,14 +483,14 @@ async def start_handler(message: Message):
     # Admin bo'lsa ham user panel ko'rsatiladi, /admin orqali admin panelga kiradi
     if await db.is_admin(user.id):
         await message.answer(
-            f"🎬 Kino roomga Xush kelibsiz! \n"
-            "Kino yoki serial ko'rish uchun uning kodini yuboring\n"
+            f"🎬 Xush kelibsiz! \n"
+            "Kinoni ko'rish uchun uning kodini yuboring\n"
 
         )
     else:
         await message.answer(
-            f"🎬 Kino roomga Xush kelibsiz! \n"
-            "Kino yoki serial ko'rish uchun uning kodini yuboring\n"
+            f"🎬 Xush kelibsiz! \n"
+            "Kinoni ko'rish uchun uning kodini yuboring\n"
 
         )
 
